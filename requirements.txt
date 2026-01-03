@@ -1,0 +1,6 @@
+crewai
+crewai-tools
+langchain-openai
+python-dotenv
+litellm
+google-generativeai
